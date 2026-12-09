@@ -15,8 +15,8 @@ android {
     namespace = "io.github.johnvondrashek.gameinfo"
     defaultConfig {
         applicationId = "io.github.johnvondrashek.gameinfo"
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
     kotlinOptions { jvmTarget = "17" }
 }

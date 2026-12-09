@@ -2,6 +2,12 @@
 
 This repository hosts a signed catalog and an Android starter project for the experimental Lemuroid Plugins fork. The starter, **Game Details**, shows the selected game's title, system, battery save filename and SHA-256 fingerprint. It requests no file, network or sensor permissions.
 
+## Download for Android
+
+Install [Lemuroid Plugins 2](https://github.com/JohnVonDrashek/Lemuroid/releases/download/plugins-v2/Lemuroid-Plugins-2.apk) first. This [preview release](https://github.com/JohnVonDrashek/Lemuroid/releases/tag/plugins-v2) includes separate APK downloads, checksums and the [full GPLv3 source](https://github.com/JohnVonDrashek/Lemuroid/tree/plugins-v2). The December 9, 2026 catalog adds Gen 1 Walker 1.1 for the exact supported English Blue cartridge revision and updates Game Details to 1.1.
+
+Walker reads your own game file on your device. Back up your in-game save and finish any current walk before updating. No ROMs, saves or cartridge artwork are included. The signed index can be fetched without an account or API key.
+
 ## Try the catalog
 
 Long-press a game in the mobile library, choose **Plugins** and tap refresh. Tap **Install**, confirm the Android prompt, then **Enable** to share the selected game's details with the plugin. **Disable** revokes access for that game. The trash icon opens Android's uninstaller for the entire plugin.

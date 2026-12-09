@@ -1,17 +1,38 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "plugins": [
+    {
+      "name": "Gen 1 Walker",
+      "description": "Take a companion from your PC box on a walk. Review levels and moves when you get back.",
+      "package": "io.github.johnvondrashek.gen1walker",
+      "version": "1.1",
+      "code": 2,
+      "api": 1,
+      "signer": "1ecede7928262677c3937126784d7c68102aa7bf622ad503c3338b22fd468ede",
+      "sha256": "55be0324048af0c8f137ca58a6769dab40fbb27c74ff0330e6f21f5d567329fb",
+      "apk": "https://github.com/JohnVonDrashek/Lemuroid/releases/download/plugins-v2/Gen1-Walker-1.1.apk",
+      "permissions": [
+        "rom.read",
+        "save.read",
+        "save.write",
+        "steps"
+      ],
+      "roms": [
+        "2a951313c2640e8c2cb21f25d1db019ae6245d9c7121f754fa61afd7bee6452d"
+      ],
+      "saveSize": 32768
+    },
     {
       "name": "Game Details",
       "description": "Check the system, save filename and exact game fingerprint on this device.",
       "package": "io.github.johnvondrashek.gameinfo",
-      "version": "1.0",
-      "code": 1,
+      "version": "1.1",
+      "code": 2,
       "api": 1,
       "signer": "1ecede7928262677c3937126784d7c68102aa7bf622ad503c3338b22fd468ede",
-      "sha256": "fc72a5a30eab75843fa215615c0f51064dd2c30ee7bf3b47672bc2b14bb8522d",
-      "apk": "https://github.com/JohnVonDrashek/lemuroid-plugins/releases/download/plugins-v1/Game-Details-1.apk",
+      "sha256": "dbc70faab44502f9ba65bbf4ffdb8b4a7aabfedacf352d63fcaf4046860d0ad5",
+      "apk": "https://github.com/JohnVonDrashek/Lemuroid/releases/download/plugins-v2/Game-Details-1.1.apk",
       "permissions": [],
       "roms": [],
       "saveSize": 0
