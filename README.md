@@ -1,12 +1,12 @@
 # LemuroidX Plugins
 
-This repository hosts a signed catalog and an Android starter project for the [LemuroidX Android emulator](https://github.com/JohnVonDrashek/LemuroidX). The starter, **Game Details**, shows the selected game's title, system, battery save filename and SHA-256 fingerprint. It requests no file, network or sensor permissions.
+This repository hosts a signed catalog and an Android starter project for the [LemuroidX Android emulator](https://github.com/JohnVonDrashek/LemuroidX). The example plugin, [Game Details](plugin-starter), shows the selected game's title, system, battery save filename and SHA-256 fingerprint. It requests no file, network or sensor permissions.
 
 ## Download for Android
 
 **[Download LemuroidX for Android](https://github.com/JohnVonDrashek/LemuroidX/releases/download/lemuroidx-v3/LemuroidX-3.apk)** · [Emulator release](https://github.com/JohnVonDrashek/LemuroidX/releases/tag/lemuroidx-v3)
 
-Install LemuroidX first, then open a game's **Plugins** menu to install [Gen 1 Walker](https://github.com/JohnVonDrashek/Gen1-Walker) or [Game Details](plugin-starter). Walker has its own [releases](https://github.com/JohnVonDrashek/Gen1-Walker/releases). The catalog signing key is unchanged. Existing installations can still refresh the catalog without adding a new source.
+Install LemuroidX first, then open a game's **Plugins** menu to install [Gen 1 Walker](https://github.com/JohnVonDrashek/Gen1-Walker) or [Game Details](plugin-starter). You can also download [Game Details from this repo](https://github.com/JohnVonDrashek/LemuroidX-Plugins/releases/tag/game-details-v1.1) or [Walker from its own repo](https://github.com/JohnVonDrashek/Gen1-Walker/releases). The catalog signing key is unchanged. Existing installations can still refresh the catalog without adding a new source.
 
 Walker reads your own game file on your device. Back up your in-game save and finish any current walk before updating. No ROMs, saves or cartridge artwork are included. The signed index can be fetched without an account or API key.
 
@@ -27,6 +27,8 @@ git clone https://github.com/JohnVonDrashek/LemuroidX-Plugins.git
 cd LemuroidX-Plugins
 ./gradlew :plugin-starter:assembleDebug
 ```
+
+The [Game Details guide](plugin-starter/README.md) covers building and signing the example.
 
 Open [DetailsActivity](plugin-starter/src/main/java/io/github/lemuroid/sample/DetailsActivity.kt) and the [manifest](plugin-starter/src/main/AndroidManifest.xml). Change the application ID, label and package for your app. Keep the OPEN_GAME action and DEFAULT category. The emulator starts the activity for a result. The activity should finish if [GameLink.from](plugin-api/src/main/java/io/github/lemuroid/plugins/GameLink.kt) returns null.
 
