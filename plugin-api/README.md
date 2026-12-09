@@ -1,6 +1,6 @@
 # GameLink for Android
 
-This module is where we maintain [GameLink](src/main/java/io/github/lemuroid/plugins/GameLink.kt) and the [package visibility declaration](src/main/AndroidManifest.xml). [Game Details](../plugin-starter) builds against this module directly. LemuroidX, Gen 1 Walker and other Android apps can use a tagged build from [GitHub Releases](https://github.com/JohnVonDrashek/LemuroidX-Plugins/releases).
+This module is where we maintain [GameLink](src/main/java/io/github/lemuroid/plugins/GameLink.kt) and the [package visibility declaration](src/main/AndroidManifest.xml). [Game Details](../plugin-starter) builds against this module directly. LemuroidX, Gen 1 Walker and other Android apps can use a tagged build from [GitHub Releases](https://github.com/LemuroidX/LemuroidX-Plugins/releases).
 
 ## Use GameLink in another project
 
@@ -11,7 +11,7 @@ exclusiveContent {
     forRepository {
         ivy {
             name = "LemuroidXPlugins"
-            url = uri("https://github.com/JohnVonDrashek/LemuroidX-Plugins/releases/download")
+            url = uri("https://github.com/LemuroidX/LemuroidX-Plugins/releases/download")
             patternLayout { artifact("[artifact]-[revision]/[artifact]-[revision](-[classifier]).[ext]") }
             metadataSources { artifact() }
         }
@@ -56,7 +56,7 @@ cp plugin-api/build/outputs/aar/plugin-api-release.aar "$out/$tag.aar"
 git archive --format=zip -o "$out/$tag-sources.jar" HEAD:plugin-api/src/main/java
 (cd "$out" && shasum -a 256 "$tag.aar" "$tag-sources.jar" > SHA256SUMS.txt)
 gh release create "$tag" "$out/$tag.aar" "$out/$tag-sources.jar" "$out/SHA256SUMS.txt" \
-  --repo JohnVonDrashek/LemuroidX-Plugins --target "$(git rev-parse HEAD)" \
+  --repo LemuroidX/LemuroidX-Plugins --target "$(git rev-parse HEAD)" \
   --title "GameLink $version" --latest=false --generate-notes
 ```
 

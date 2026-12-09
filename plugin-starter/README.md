@@ -1,6 +1,6 @@
 # Game Details
 
-Game Details is the example plugin for [LemuroidX](https://github.com/JohnVonDrashek/LemuroidX). It shows the selected game’s title, system, save filename and SHA-256 fingerprint. The emulator passes those values to the plugin when you open it. Game Details never opens the ROM or save.
+Game Details is the example plugin for [LemuroidX](https://github.com/LemuroidX/LemuroidX). It shows the selected game’s title, system, save filename and SHA-256 fingerprint. The emulator passes those values to the plugin when you open it. Game Details never opens the ROM or save.
 
 ## Try it on your phone
 
