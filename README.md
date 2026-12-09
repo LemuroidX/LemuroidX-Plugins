@@ -1,10 +1,12 @@
 # LemuroidX Plugins
 
-This repository hosts a signed catalog and an Android starter project for the LemuroidX Android emulator. The starter, **Game Details**, shows the selected game's title, system, battery save filename and SHA-256 fingerprint. It requests no file, network or sensor permissions.
+This repository hosts a signed catalog and an Android starter project for the [LemuroidX Android emulator](https://github.com/JohnVonDrashek/LemuroidX). The starter, **Game Details**, shows the selected game's title, system, battery save filename and SHA-256 fingerprint. It requests no file, network or sensor permissions.
 
 ## Download for Android
 
-Install the LemuroidX emulator first. The [previous release](https://github.com/JohnVonDrashek/Lemuroid/releases/tag/plugins-v2) was named Lemuroid Plugins. It supports the same signed catalog. The December 9, 2026 catalog adds Gen 1 Walker 1.1 for the exact supported English Blue cartridge revision and updates Game Details to 1.1.
+**[Download LemuroidX for Android](https://github.com/JohnVonDrashek/LemuroidX/releases/download/lemuroidx-v3/LemuroidX-3.apk)** · [All APKs and source](https://github.com/JohnVonDrashek/LemuroidX/releases/tag/lemuroidx-v3)
+
+Install LemuroidX first, then open a game's **Plugins** menu to install Gen 1 Walker or Game Details. Existing Lemuroid Plugins installations use the same catalog URL and signing key.
 
 Walker reads your own game file on your device. Back up your in-game save and finish any current walk before updating. No ROMs, saves or cartridge artwork are included. The signed index can be fetched without an account or API key.
 
