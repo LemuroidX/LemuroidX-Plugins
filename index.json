@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "plugins": [
+    {
+      "name": "Game Details",
+      "description": "Check the system, save filename and exact game fingerprint on this device.",
+      "package": "io.github.johnvondrashek.gameinfo",
+      "version": "1.0",
+      "code": 1,
+      "api": 1,
+      "signer": "1ecede7928262677c3937126784d7c68102aa7bf622ad503c3338b22fd468ede",
+      "sha256": "fc72a5a30eab75843fa215615c0f51064dd2c30ee7bf3b47672bc2b14bb8522d",
+      "apk": "https://github.com/JohnVonDrashek/lemuroid-plugins/releases/download/plugins-v1/Game-Details-1.apk",
+      "permissions": [],
+      "roms": [],
+      "saveSize": 0
+    }
+  ]
+}

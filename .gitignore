@@ -1,0 +1,13 @@
+.gradle/
+.idea/
+.kotlin/
+**/build/
+*.iml
+*.apk
+*.jks
+*.pem
+*.keystore
+*.pfx
+*.p12
+local.properties
+.DS_Store
