@@ -18,6 +18,10 @@ The host loads the [signed catalog](https://raw.githubusercontent.com/JohnVonDra
 
 The catalog public key's SHA-256 fingerprint is `b2cb1be1a42a19ef6c9a1c3e0ab96454129b507f4079b16244ed97a37241c391`. Always verify new sources independently. Anyone controlling a trusted source can recommend Android apps. Review each app's permissions before allowing access.
 
+## Plugin API
+
+We maintain [GameLink](plugin-api) here. Game Details builds against the source so you can try API changes locally. If your plugin has its own repo, [add the published Android library](plugin-api/README.md#use-gamelink-in-another-project) and choose which release to use.
+
 ## Build your first plugin
 
 Use JDK 17, Android SDK 35 and the included Gradle wrapper. From a terminal with the Android SDK configured, run
