@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "plugins": [
     {
       "name": "Gen 1 Walker",
@@ -32,7 +32,7 @@
       "api": 1,
       "signer": "1ecede7928262677c3937126784d7c68102aa7bf622ad503c3338b22fd468ede",
       "sha256": "dbc70faab44502f9ba65bbf4ffdb8b4a7aabfedacf352d63fcaf4046860d0ad5",
-      "apk": "https://github.com/JohnVonDrashek/LemuroidX/releases/download/lemuroidx-v3/Game-Details-1.1.apk",
+      "apk": "https://github.com/JohnVonDrashek/LemuroidX-Plugins/releases/download/game-details-v1.1/Game-Details-1.1.apk",
       "permissions": [],
       "roms": [],
       "saveSize": 0
