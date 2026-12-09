@@ -4,9 +4,9 @@ This repository hosts a signed catalog and an Android starter project for the [L
 
 ## Download for Android
 
-**[Download LemuroidX for Android](https://github.com/JohnVonDrashek/LemuroidX/releases/download/lemuroidx-v3/LemuroidX-3.apk)** · [All APKs and source](https://github.com/JohnVonDrashek/LemuroidX/releases/tag/lemuroidx-v3)
+**[Download LemuroidX for Android](https://github.com/JohnVonDrashek/LemuroidX/releases/download/lemuroidx-v3/LemuroidX-3.apk)** · [Emulator release](https://github.com/JohnVonDrashek/LemuroidX/releases/tag/lemuroidx-v3)
 
-Install LemuroidX first, then open a game's **Plugins** menu to install Gen 1 Walker or Game Details. The catalog signing key is unchanged. Existing installations can still refresh the catalog without adding a new source.
+Install LemuroidX first, then open a game's **Plugins** menu to install [Gen 1 Walker](https://github.com/JohnVonDrashek/Gen1-Walker) or [Game Details](plugin-starter). Walker has its own [releases](https://github.com/JohnVonDrashek/Gen1-Walker/releases). The catalog signing key is unchanged. Existing installations can still refresh the catalog without adding a new source.
 
 Walker reads your own game file on your device. Back up your in-game save and finish any current walk before updating. No ROMs, saves or cartridge artwork are included. The signed index can be fetched without an account or API key.
 

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "plugins": [
     {
       "name": "Gen 1 Walker",
@@ -11,7 +11,7 @@
       "api": 1,
       "signer": "1ecede7928262677c3937126784d7c68102aa7bf622ad503c3338b22fd468ede",
       "sha256": "55be0324048af0c8f137ca58a6769dab40fbb27c74ff0330e6f21f5d567329fb",
-      "apk": "https://github.com/JohnVonDrashek/LemuroidX/releases/download/lemuroidx-v3/Gen1-Walker-1.1.apk",
+      "apk": "https://github.com/JohnVonDrashek/Gen1-Walker/releases/download/v1.1/Gen1-Walker-1.1.apk",
       "permissions": [
         "rom.read",
         "save.read",
