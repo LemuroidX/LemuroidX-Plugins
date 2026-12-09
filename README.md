@@ -6,7 +6,7 @@ This repository hosts a signed catalog and an Android starter project for the [L
 
 **[Download LemuroidX for Android](https://github.com/JohnVonDrashek/LemuroidX/releases/download/lemuroidx-v3/LemuroidX-3.apk)** · [All APKs and source](https://github.com/JohnVonDrashek/LemuroidX/releases/tag/lemuroidx-v3)
 
-Install LemuroidX first, then open a game's **Plugins** menu to install Gen 1 Walker or Game Details. Existing Lemuroid Plugins installations use the same catalog URL and signing key.
+Install LemuroidX first, then open a game's **Plugins** menu to install Gen 1 Walker or Game Details. The catalog signing key is unchanged. Existing installations can still refresh the catalog without adding a new source.
 
 Walker reads your own game file on your device. Back up your in-game save and finish any current walk before updating. No ROMs, saves or cartridge artwork are included. The signed index can be fetched without an account or API key.
 
@@ -14,7 +14,7 @@ Walker reads your own game file on your device. Back up your in-game save and fi
 
 Long-press a game in the mobile library, choose **Plugins** and tap refresh. Tap **Install**, confirm the Android prompt, then **Enable** to share the selected game's details with the plugin. **Disable** revokes access for that game. The trash icon opens Android's uninstaller for the entire plugin.
 
-The host loads the [signed catalog](https://raw.githubusercontent.com/JohnVonDrashek/lemuroid-plugins/main/catalog.json) and compares the ROM fingerprint on the device. The request contains no ROM, fingerprint or save. The [readable index](index.json) is the exact content signed by the publisher.
+The host loads the [signed catalog](https://raw.githubusercontent.com/JohnVonDrashek/LemuroidX-Plugins/main/catalog.json) and compares the ROM fingerprint on the device. The request contains no ROM, fingerprint or save. The [readable index](index.json) is the exact content signed by the publisher.
 
 The catalog public key's SHA-256 fingerprint is `b2cb1be1a42a19ef6c9a1c3e0ab96454129b507f4079b16244ed97a37241c391`. Always verify new sources independently. Anyone controlling a trusted source can recommend Android apps. Review each app's permissions before allowing access.
 
@@ -23,8 +23,8 @@ The catalog public key's SHA-256 fingerprint is `b2cb1be1a42a19ef6c9a1c3e0ab9645
 Use JDK 17, Android SDK 35 and the included Gradle wrapper. From a terminal with the Android SDK configured, run
 
 ```sh
-git clone https://github.com/JohnVonDrashek/lemuroid-plugins.git
-cd lemuroid-plugins
+git clone https://github.com/JohnVonDrashek/LemuroidX-Plugins.git
+cd LemuroidX-Plugins
 ./gradlew :plugin-starter:assembleDebug
 ```
 
